@@ -9,7 +9,7 @@ Software Engineer | Backend, Full-Stack & Applied AI/ML
   <a href="https://www.linkedin.com/in/farzadyounespour/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:farzadyounespour@yahoo.com">
+  <a href="mailto:farzadyounespour@gmail.com">
     <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=maildotru&logoColor=white"/>
   </a>
 </p>
